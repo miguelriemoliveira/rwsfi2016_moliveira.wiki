@@ -22,6 +22,8 @@ Now you can clone the repository (check in your github page the url of your repo
 
 Don't forget to change the name of the repository to yours.
 
+Add a .gitignore file from [here](https://github.com/github/gitignore/blob/master/ROS.gitignore)
+
 # Create a ROS package inside the repository
 
 ```bash
