@@ -2,7 +2,9 @@
 
 In you catkin workspace, create a folder which will contain all the code for the workshop
 
-    mkdir ~/catkin_ws/src/rws2016
+```bash
+mkdir ~/catkin_ws/src/rws2016
+```
 
 # Create a git hub repository and clone
 Go to
