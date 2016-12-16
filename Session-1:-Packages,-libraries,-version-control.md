@@ -3,19 +3,16 @@
 In you catkin workspace, create a folder which will contain all the code for the workshop
 
 ```bash
-mkdir ~/catkin_ws/src/rws2016
+mkdir ~/catkin_ws/src/rwsfi2016
 ```
 
 # Create a git hub repository and clone
-Go to
 
-    https://github.com/
+Go to [https://github.com/](https://github.com/) and sign in. Create your first repository, naming of the repository should be: 
 
-and sign in. Create your first repository, naming of the repository should be: 
+    rwsfi2016_<f><lastname>
 
-    rws2016_rws2016_<f><lastname>
-
-if you are called **f**irstname **lastname**. 
+assuming if you are called **f**irstname **lastname**. 
 In my case, Miguel Oliveira, I created the repository rws2016_moliveira.
 
 Now you can clone the repo (check in your github page the url of your repo)
