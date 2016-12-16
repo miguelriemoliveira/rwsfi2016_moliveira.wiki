@@ -17,7 +17,7 @@ In my case, **M**iguel **Oliveira**, I created the repository rwsfi2016_moliveir
 
 Now you can clone the repository (check in your github page the url of your repo)
    
-    cd ~/catkin_ws/src/rws2016
+    cd ~/catkin_ws/src/rwsfi2016
     git clone https://github.com/miguelriemoliveira/rwsfi2016_moliveira.git
 
 Don't forget to change the name of the repository to yours.
@@ -25,7 +25,7 @@ Don't forget to change the name of the repository to yours.
 # Create a ROS package inside the repository
 
 ```bash
-cd ~/catkin_ws/src/rws2016/rws2016_moliveira
+cd ~/catkin_ws/src/rwsfi2016/rwsfi2016_moliveira
 catkin_create_pkg player_moliveira std_msgs rospy roscpp
 ```
 
@@ -33,17 +33,16 @@ package should be named player_flastname, if you are called **f**irstname **last
 
 # Sync your git repo
 
-Now that we have created a new ros package inside the repo, we should synchronize our local copy of the repo with the master version.
+Now that we have created a new ROS package inside the repository, we should synchronize our local copy with the master version.
 
-    cd ~/catkin_ws/src/rws2016/rws2016_moliveira
-    git status
-    git add player_moliveira
-    git status
-    git commit -m "Added a ros package"
-    git push
-
-    
-
+```bash
+cd ~/catkin_ws/src/rwsfi2016/rwsfi2016_moliveira
+git status
+git add player_moliveira
+git status
+git commit -m "Added a ros package"
+git push
+```  
 
 This small instroduction to c++ is based on the work of Jorge Almeida.
 Check his pdf for additional information.
