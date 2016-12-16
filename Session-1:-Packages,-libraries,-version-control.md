@@ -48,7 +48,7 @@ git push
 
 first lets create a file:
 
-    cd ~/catkin_ws/src/rws2016/rws2016_moliveira/player_moliveira/src
+    roscd player_moliveira/src
     touch player_moliveira_node.cpp
 
 and paste the following inside the file:
