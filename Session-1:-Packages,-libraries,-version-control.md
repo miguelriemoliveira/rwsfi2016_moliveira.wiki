@@ -44,16 +44,7 @@ git commit -m "Added a ros package"
 git push
 ```  
 
-This small instroduction to c++ is based on the work of Jorge Almeida.
-Check his pdf for additional information.
-
-Some interesting links:
-
-[http://www.cplusplus.com/doc/tutorial/](http://www.cplusplus.com/doc/tutorial/)
-
-[https://class.coursera.org/cplusplus4c-002/lecture](https://class.coursera.org/cplusplus4c-002/lecture)
-
-We will use c++ functionalities to create code for our game. Later on we will plug in the ROS stuff to this code skeleton.
+# Creating a ros node and compiling
 
 first lets create a file:
 
@@ -73,6 +64,15 @@ int main()
 ```
 
 Editing _CMakeLists.txt_, compiling with _catkin_make_ and executing with _rosrun_
+
+
+# Inheriting class player and class team, 
+
+We will use c++ functionalities to create the code for our game. 
+In particular, there are two classes **Player** and **Team** are already done, are located in **rwsfi2016_libs**. They are the same for everyone.
+
+We will include this library to access this code and extend the class **Player** with a new class which inherits from it, class **MyPlayer**. Class MyPlayer is code written by each of you on your cpp ros node.
+
 
 # Classes, constructor and public atributes
 
