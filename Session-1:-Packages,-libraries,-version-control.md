@@ -46,7 +46,7 @@ git commit -m "Added a ros package"
 git push
 ```  
 
-# Creating a ros node and compiling
+# Creating a ros node and testing the compilation
 
 first lets create a file:
 
@@ -67,7 +67,6 @@ int main()
 
 Editing _CMakeLists.txt_, compiling with _catkin_make_ and executing with _rosrun_
 
-
 # Inheriting class player and class team, 
 
 We will use c++ functionalities to create the code for our game. 
@@ -79,7 +78,7 @@ Explain class [player](https://github.com/miguelriemoliveira/rwsfi2016_moliveira
 
 Explain class [team](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/blob/master/rwsfi2016_libs/include/rwsfi2016_libs/team.h)
 
-# Creating a class **MyPlayer** in our node
+# Creating a class **MyPlayer** in our node (replace the previous code)
 
 Should inherit class **Player**
 Should implement the virtual method play()
