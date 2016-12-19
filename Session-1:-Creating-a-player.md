@@ -73,7 +73,7 @@ int main(int argc, char **argv)
 3. Executing with _rosrun_
 4. An alias in .bashrc with cc?
 
-# Inheriting class player and class team, 
+# Inheriting class player and class team
 
 We will use c++ functionalities to create the code for our game. 
 In particular, there are two classes **Player** and **Team** are already done, are located in **rwsfi2016_libs**. They are the same for everyone. This is done so that everyone plays by the same rules and so that we may reuse code.
@@ -88,7 +88,8 @@ We will include this library to access this code and extend the class **Player**
 
 1. Use the previously created **player_moliveira.cpp** file (jusr erase the previous code).
 2. Class **MyPlayer** inherits from class **Player**
-3. Class **MyPlayer** should implement the virtual method **void play(const rwsfi2016_msgs::MakeAPlay& msg)**. 4. This is where the intelligence of the player is defined, i.e., the unique behaviour.
+3. Class **MyPlayer** should implement the virtual method **void play(const rwsfi2016_msgs::MakeAPlay& msg)**. 
+4. This is where the intelligence of the player is defined, i.e., the unique behaviour.
 
 An example you can copy paste to your cpp file:
 
@@ -156,3 +157,28 @@ int main(int argc, char** argv)
   ros::spin();
 }
 ```
+
+# Compile and Test
+
+To compile:
+
+```bash
+cd ~/catkin_ws/src && catkin_make -j8
+```
+
+launch roscore and create rosparams of teams:
+
+```bash
+roscore
+rosparam set red ["/red_player1","/red_player2"]
+rosparam set green ["/green_player1", "/green_player2", "/green_player3"]
+rosparam set blue ["/moliveira","/blue_player2"]
+```
+
+Now launch your player:
+
+```bash
+rosrun player_moliveira player_moliveira
+```
+
+
