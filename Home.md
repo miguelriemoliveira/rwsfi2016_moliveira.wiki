@@ -28,5 +28,5 @@ systems
 
 # Prerequisites
 
-You must first make sure you have all the [prerequisites](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/Prerequisites) completed.
+You must first make sure you have all the [prerequisites](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/wiki/Prerequisites) completed.
 
