@@ -53,7 +53,7 @@ git push
 first lets create a file:
 
     roscd player_moliveira/src
-    touch player_moliveira_node.cpp
+    touch player_moliveira.cpp
 
 and paste the following inside the file:
 
@@ -80,9 +80,9 @@ In particular, there are two classes **Player** and **Team** are already done, a
 
 We will include this library to access this code and extend the class **Player** with a new class which inherits from it, class **MyPlayer**. Class MyPlayer is code written by each of you on your cpp ros node.
 
-Explain class [player](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/blob/master/rwsfi2016_libs/include/rwsfi2016_libs/player.h)
+1. Class [player] (https://github.com/miguelriemoliveira/rwsfi2016_moliveira/blob/master/rwsfi2016_libs/include/rwsfi2016_libs/player.h) contains a basic set of funcionalities for each player
 
-Explain class [team](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/blob/master/rwsfi2016_libs/include/rwsfi2016_libs/team.h)
+2. Class [team](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/blob/master/rwsfi2016_libs/include/rwsfi2016_libs/team.h) contains a list of players on the team along with additional team related funcionalities
 
 # Creating a class **MyPlayer** in our node (replace the previous code)
 
