@@ -35,6 +35,9 @@ You must first make sure you have all the [prerequisites](https://github.com/mig
 Each session should take around 4 hours.
 
 [Session1](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/wiki/Session-1:-Creating-a-player)
+
 [Session2](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/wiki/Session-2:-Lets-play!)
+
 [Session3](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/wiki/Session-3:-Hunting-or-fleeing%3F)
+
 [Session4](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/wiki/Session-4:-Can-you-perceive%3F)
