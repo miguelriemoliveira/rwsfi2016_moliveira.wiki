@@ -58,12 +58,13 @@ first lets create a file:
 and paste the following inside the file:
 
 ```cpp
-#include <iostream>
-    
-int main()
+#include <ros/ros.h>
+
+int main(int argc, char **argv)
 {
-    std::cout << "Hello world" << std::endl;           
-    return 1;                                                      
+  ros::init(argc, argv, "my_first_ros_node");
+  ROS_INFO("Hello world from node");
+  ros::spin();
 }
 ```
 
