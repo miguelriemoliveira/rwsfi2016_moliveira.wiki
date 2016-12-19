@@ -14,17 +14,6 @@ Explain how ros tf's work
 2. Use the **void move(double displacement, double turn_angle)** method from class **Player**
 3. Check the **StampedTransform getPose(double time_to_wait=DEFAULT_TIME)**
 
-# Implement a custom player behaviour
-
-The idea is to extend the virtual method play() by implementing your own play() function.
-
-Try to implement different behaviours:
-
-1. Follow the team leader
-2. Stay inside the arena
-3. Hunt closest prey
-4. Flee from closest hunter
-
 # Launching all the players at once
 
 1. Explain the launch file
