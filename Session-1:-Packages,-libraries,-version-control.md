@@ -67,7 +67,10 @@ int main()
 }
 ```
 
-Editing _CMakeLists.txt_, compiling with _catkin_make_ and executing with _rosrun_
+1. Editing _CMakeLists.txt_
+2. Compiling with _catkin_make_ 
+3. Executing with _rosrun_
+4. An alias in .bashrc with cc?
 
 # Inheriting class player and class team, 
 
