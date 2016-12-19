@@ -15,6 +15,8 @@ Go to [https://github.com/](https://github.com/) and sign in. Create your first 
 assuming if you are called **f**irstname **lastname**. 
 In my case, **M**iguel **Oliveira**, I created the repository rwsfi2016_moliveira.
 
+**You should always replace the instructions with your name.**
+
 Now you can clone the repository (check in your github page the url of your repo)
    
     cd ~/catkin_ws/src/rwsfi2016
@@ -46,7 +48,7 @@ git commit -m "Added a ros package"
 git push
 ```  
 
-# Creating a ros node and testing the compilation
+# Creating a ros node and compiling
 
 first lets create a file:
 
