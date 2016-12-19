@@ -7,13 +7,17 @@ Basic rules:
 * A player is killed if a hunter (another player belonging to the hunter team) gets close enough
 * The team which has hunted more players wins the game
 
-# Workshop at FEUP INESC, June 2015 
+# Workshop at FEUP INESC
+
+This event took place in June 2015. Check the videos.
 
 https://youtu.be/C93js1oIE68
 
 https://youtu.be/Z-a_oBSD0sg
 
-# Workshop at University of Aviero, February /March 2015 
+# Workshop at University of Aveiro
+
+This event took place in February and March 2016. Check the videos.
 
 https://youtu.be/2_QunQyM_hE
 
