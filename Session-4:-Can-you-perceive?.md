@@ -9,4 +9,6 @@ We will use four objects from the [washigton rgbd dataset](https://rgbd-dataset.
 
 1. 
 
+![banana](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/blob/master/pcd/banana.png)
+
 # Classification of objects
