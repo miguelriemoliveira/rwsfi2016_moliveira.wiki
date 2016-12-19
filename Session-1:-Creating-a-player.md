@@ -88,9 +88,9 @@ We will include this library to access this code and extend the class **Player**
 
 1. Use the previously created **player_moliveira.cpp** file (jusr erase the previous code).
 2. Class **MyPlayer** inherits from class **Player**
-3. Class **MyPlayer** should implement the virtual method _void play(const rwsfi2016_msgs::MakeAPlay& msg)_
+3. Class **MyPlayer** should implement the virtual method **void play(const rwsfi2016_msgs::MakeAPlay& msg)**. 4. This is where the intelligence of the player is defined, i.e., the unique behaviour.
 
-An example:
+An example you can copy paste to your cpp file:
 
 ```cpp
 /* _________________________________
