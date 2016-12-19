@@ -84,10 +84,11 @@ We will include this library to access this code and extend the class **Player**
 
 2. Class [team](https://github.com/miguelriemoliveira/rwsfi2016_moliveira/blob/master/rwsfi2016_libs/include/rwsfi2016_libs/team.h) contains a list of players on the team along with additional team related funcionalities
 
-# Creating a class **MyPlayer** in our node (replace the previous code)
+# Creating a class **MyPlayer**
 
-Should inherit class **Player**
-Should implement the virtual method play()
+1. Use the previously created **player_moliveira.cpp** file (jusr erase the previous code).
+2. Class **MyPlayer** inherits from class **Player**
+3. Class **MyPlayer** should implement the virtual method _void play(const rwsfi2016_msgs::MakeAPlay& msg)_
 
 An example:
 
