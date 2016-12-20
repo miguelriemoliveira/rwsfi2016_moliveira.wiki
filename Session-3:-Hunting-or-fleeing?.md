@@ -36,6 +36,15 @@ To compile, you know
 cd ~/catkin_ws
 catkin_make
 ``` 
-# Start hunting ... or fleeing?
+# 
 
-Implementent different behaviours
+
+
+# Implement a custom player behaviour
+
+Start hunting ... or fleeing? The idea is to extend the virtual method play() by implementing your own play() function. Try to implement different behaviors and see how they work out.
+
+1. Follow the team leader
+2. Stay inside the arena
+3. Hunt closest prey
+4. Flee from closest hunter
