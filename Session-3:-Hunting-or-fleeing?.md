@@ -36,9 +36,6 @@ To compile, you know
 cd ~/catkin_ws
 catkin_make
 ``` 
-# 
-
-
 
 # Implement a custom player behaviour
 
