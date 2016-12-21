@@ -18,5 +18,7 @@ https://github.com/joaoleao15/rwsfi2016_jleao.git
 
 **Team blue**
 
+Maria Miranda [mmiranda]
+https://github.com/maria-miranda/rwsfi2016_mmiranda.git
 Miguel Oliveira [mriem]
 https://github.com/miguelriemoliveira/rws2016_moliveira.git
