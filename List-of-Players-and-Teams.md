@@ -4,6 +4,7 @@ Fill in your name and github repository
 
 Jose Xavier [jxavier]
 https://github.com/metropt/rwsfi2016_jxavier.git
+
 Manuel Camarneiro [mcamarneiro]
 https://github.com/mcamarneiro/rwsfi2016_mcamarneiro.git
 
