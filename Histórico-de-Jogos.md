@@ -1,3 +1,7 @@
+JOGO 5: (Equipa Vencedora = RED)
+
+R = 7; G = -10; B = 3;
+
 JOGO 4: (Empate = GREEN + RED)
 
 R = 5; G = 5; B = -10;
