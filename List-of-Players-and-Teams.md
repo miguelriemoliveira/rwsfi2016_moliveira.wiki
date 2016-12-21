@@ -14,6 +14,8 @@ Tiago Esteves [testeves]
 https://github.com/jamessteve/rwsfi2016_testeves.git
 João Leão [jleao]
 https://github.com/joaoleao15/rwsfi2016_jleao.git
+Joana Santos [JSantos]
+https://github.com/JoanaS/rwsfi2016_jsantos.git
 ...
 
 **Team blue**
