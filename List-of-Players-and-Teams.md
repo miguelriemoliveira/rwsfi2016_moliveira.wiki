@@ -8,9 +8,6 @@ https://github.com/metropt/rwsfi2016_jxavier.git
 Manuel Camarneiro [mcamarneiro]
 https://github.com/mcamarneiro/rwsfi2016_mcamarneiro.git
 
-Ines Domingues [idomingues]
-https://github.com/InesDominguesFI/rwsfi2016_idomingues.git
-
 **Team green**
 
 Tiago Esteves [testeves]
@@ -25,5 +22,7 @@ https://github.com/JoanaS/rwsfi2016_jsantos.git
 
 Maria Miranda [mmiranda]
 https://github.com/maria-miranda/rwsfi2016_mmiranda.git
+Daniel Campos [dcampos]
+https://github.com/danielfbcampos/rwsfi2016_dcampos.git
 Miguel Oliveira [mriem]
 https://github.com/miguelriemoliveira/rws2016_moliveira.git
