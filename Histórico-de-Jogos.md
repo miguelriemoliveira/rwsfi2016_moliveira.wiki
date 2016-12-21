@@ -1,3 +1,7 @@
+JOGO 3: (Equipa Vencedora = GREEN)
+
+R = -4; G = 3; B = 1;
+
 JOGO 2: (Equipa Vencedora = GREEN)
 
 R = 1; G = 10; B = -11;
