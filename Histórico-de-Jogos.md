@@ -1,3 +1,18 @@
+
+# Somatório dos jogos (Vitoria = 1, Empate = 0.5 (ou 0.33), Derrota = 0)
+
+RED = 5
+
+GREEN = 2.5 
+
+BLUE = 1.5
+
+# Jogos
+
+JOGO 9: (Equipa Vencedora = RED)
+
+R = 4; G = -5; B = 1;
+
 JOGO 8: (Equipa Vencedora = RED)
 
 R = 2; G = 1; B = -3;
