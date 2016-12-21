@@ -5,9 +5,13 @@ RED = 5.0
 
 GREEN = 3.0 
 
-BLUE = 2.0
+BLUE = 3.0
 
 # Jogos
+
+JOGO 9: (Equipa Vencedora = BLUE)
+
+R = -3; G = -4; B = 7;
 
 JOGO 9: (Equipa Vencedora = GREEN e BLUE)
 
