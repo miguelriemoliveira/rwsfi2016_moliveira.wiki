@@ -1,3 +1,7 @@
+JOGO 8: (Equipa Vencedora = RED)
+
+R = 2; G = 1; B = -3;
+
 JOGO 7: (Empate = BLUE + RED)
 
 R = 1; G = -2; B = 1;
