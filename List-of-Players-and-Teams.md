@@ -1,6 +1,7 @@
 Fill in your name and github repository
 
 **Team red**
+
 Jose Xavier [jxavier]
 https://github.com/metropt/rwsfi2016_jxavier.git
 https://github.com/mcamarneiro/rwsfi2016_mcamarneiro.git
