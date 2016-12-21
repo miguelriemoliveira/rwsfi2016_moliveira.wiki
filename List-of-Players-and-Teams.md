@@ -2,9 +2,6 @@ Fill in your name and github repository
 
 **Team red**
 
-Miguel Oliveira
-
-https://github.com/miguelriemoliveira/rws2016_moliveira.git
 
 **Team green**
 
@@ -12,4 +9,5 @@ https://github.com/miguelriemoliveira/rws2016_moliveira.git
 
 **Team blue**
 
-...
+Miguel Oliveira [mriem]
+https://github.com/miguelriemoliveira/rws2016_moliveira.git
