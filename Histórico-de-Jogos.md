@@ -1,3 +1,7 @@
+JOGO 6: (Equipa Vencedora = RED)
+
+R = 2; G = -1; B = -1;
+
 JOGO 5: (Equipa Vencedora = RED)
 
 R = 7; G = -10; B = 3;
