@@ -7,6 +7,8 @@ https://github.com/mcamarneiro/rwsfi2016_mcamarneiro.git
 
 **Team green**
 
+Tiago Esteves [testeves]
+https://github.com/jamessteve/rwsfi2016_testeves
 João Leão [jleao]
 https://github.com/joaoleao15/rwsfi2016_jleao.git
 ...
