@@ -5,6 +5,7 @@ Fill in your name and github repository
 
 **Team green**
 
+João Leão [jleao]
 https://github.com/joaoleao15/rwsfi2016_jleao.git
 ...
 
