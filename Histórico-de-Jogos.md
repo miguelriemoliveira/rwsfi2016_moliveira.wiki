@@ -3,9 +3,9 @@
 
 RED = 7.0
 
-GREEN = 3.0 
+BLUE = 4.0
 
-BLUE = 3.0
+GREEN = 3.0
 
 # Jogos 22/12/2016
 
