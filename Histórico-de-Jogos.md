@@ -1,13 +1,19 @@
 
 # Somatório dos jogos (Vitoria = 1, Empate = 0.5 (ou 0.33), Derrota = 0)
 
-RED = 5.0
+RED = 6.0
 
 GREEN = 3.0 
 
 BLUE = 3.0
 
-# Jogos
+# Jogos 22/12/2016
+
+JOGO 1: (Equipa Vencedora = RED)
+
+R = 17; G = -16; B = 6; 
+
+# Jogos 21/12/2016
 
 JOGO 9: (Equipa Vencedora = BLUE)
 
