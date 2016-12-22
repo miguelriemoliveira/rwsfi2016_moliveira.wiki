@@ -9,6 +9,10 @@ BLUE = 3.0
 
 # Jogos 22/12/2016
 
+JOGO 3: (Equipa Vencedora = BLUE)
+
+R = 8; G = 4; B = 13;
+
 JOGO 2: (Equipa Vencedora = RED)
 
 R = 15; G = 6; B = -6;
