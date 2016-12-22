@@ -3,11 +3,15 @@
 
 RED = 7.0
 
-BLUE = 5.5
+BLUE = 6.5
 
 GREEN = 4.5
 
 # Jogos 22/12/2016
+
+JOGO 7: (Equipa Vencedora = BLUE)
+
+R = 5; G = 7; B = 13;
 
 JOGO 6: (Equipa Vencedora = BLUE)
 
