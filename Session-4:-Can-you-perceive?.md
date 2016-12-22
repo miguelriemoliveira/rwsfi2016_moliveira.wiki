@@ -20,6 +20,17 @@ These objects are given as point clouds and it will be the players who will have
 
 Next, we define the steps necessary to implement this.
 
-1. Listen to the point cloud **/object_point_cloud**, periodically published by the referee
-2. MyPlayer should provide a service /object/moliveira to be called by the referee
-3. Upon receiving a service request, the player should respond with the name of the object shown in the last point cloud published by the referee
+1. MyPlayer should provide a service /object/moliveira to be called by the referee (this was done yesterday)
+2. Explain the code of the referee and add the periodic call of the service
+3. Listen to the point cloud **/object_point_cloud**, periodically published by the referee (or by someone following his mandate). Check this for point cloud conversions https://github.com/miguelriemoliveira/RustBot/blob/master/rustbot_accumulate_point_clouds/src/accumulatepointcloud.cpp
+4. Upon receiving a service request, the player should respond with the name of the object shown in the last point cloud published by the referee
+
+# Image processing as well 
+
+I do not think we have time but if we do we can try it out
+
+For **sensor_msgs::Image** to opencv mat structures check this
+https://github.com/miguelriemoliveira/amazon-inesc/blob/master/amazon_object_segmentation/src/test_segment_bin.cpp
+
+line 82
+

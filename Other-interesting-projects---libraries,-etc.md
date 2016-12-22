@@ -48,6 +48,11 @@ https://www.youtube.com/watch?v=QLBTZCzSt6U
 
 Videos on the Desktop also
 
+# RViz Interactive Markers
+
+https://github.com/miguelriemoliveira/OccludedObjectRecognition
+
+
 # ROS Actions
 
 http://wiki.ros.org/actionlib
