@@ -3,11 +3,15 @@
 
 RED = 7.0
 
-BLUE = 4.5
+BLUE = 5.5
 
 GREEN = 4.5
 
 # Jogos 22/12/2016
+
+JOGO 6: (Equipa Vencedora = BLUE)
+
+R = 3; G = 8; B = 14;
 
 JOGO 5: (Empate = BLUE + GREEN)
 
