@@ -5,9 +5,13 @@ RED = 7.0
 
 BLUE = 4.0
 
-GREEN = 3.0
+GREEN = 4.0
 
 # Jogos 22/12/2016
+
+JOGO 4: (Equipa Vencedora = GREEN)
+
+R = 6; G = 12; B = 7;
 
 JOGO 3: (Equipa Vencedora = BLUE)
 
