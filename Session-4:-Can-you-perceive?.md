@@ -1,5 +1,9 @@
 # Introduction
 
+Ver aqui como subscrever point clous e converter para pcl::Pointcloud
+
+https://github.com/miguelriemoliveira/RustBot/blob/master/rustbot_accumulate_point_clouds/src/accumulatepointcloud.cpp#L26
+
 In this last session, the goal is to make our player be able to identify objects from 3D point cloud data. 
 This recognition operation is to be done only when requested by the referee. If the player succeeds, the team will be given a bonus score.
 
